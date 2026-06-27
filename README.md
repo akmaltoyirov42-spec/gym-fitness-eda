@@ -1,4 +1,4 @@
-# gym members data — cleaning + EDA
+# gym members data — cleaning 
 
 a beginner data analysis project on a gym members dataset (age, gender, BMI, workout type, calories burned, experience level). i cleaned the data, made a couple of new columns, and explored it with charts to find patterns. this was me practicing the basic data workflow — load, clean, explore, visualize.
 
